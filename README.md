@@ -33,8 +33,8 @@ A browser extension that turns your bookmarks toolbar into an LRU cache: pinned 
 Most of my work has been in robotics:
 
 - **XP Robotics** (now): physical AI. Data engines that turn real-world capture into training data for robots, SLAM, and hand tracking.
-- **IISc**: autonomy and motion planning for agricultural drones, as part of a research project.
-- **Newspace**: visual SLAM and navigation for drones in military applications.
+- **Mobile Robotics Lab @ Indian Institute of Science (IISc)**: autonomy and motion planning for agricultural drones, as part of a research project.
+- **Newspace Research & Technologies**: visual SLAM and navigation for drones in military applications.
 
 I've also done full-stack development with Next.js, Go, and FastAPI, most recently at **Solvendo**.
 
