@@ -9,7 +9,7 @@ More about me, my writing, and my music: **[vthsa.in](https://vthsa.in)**
 ### Selected projects
 
 <p align="center">
-  <img src="assets/collage.gif" width="100%" alt="Collage of projects: Coheremix, nts-tui, Aami & The Mangrove, WikiTree, URDF Tweaker, an A* path search, and two Processing sketches">
+  <img src="assets/projects-collage.gif" width="100%" alt="Collage of projects: Coheremix, nts-tui, Aami & The Mangrove, WikiTree, URDF Tweaker, an A* path search, and two Processing sketches">
 </p>
 
 **[Coheremix](https://coheremix.vthsa.in)** ·
