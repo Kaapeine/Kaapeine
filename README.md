@@ -9,9 +9,15 @@ More about me, my writing, and my music: **[vthsa.in](https://vthsa.in)**
 ### Selected projects
 
 <p align="center">
-  <a href="https://github.com/Kaapeine/nts-tui"><img src="assets/nts-tui.jpg" width="32%" alt="nts-tui: a terminal client for NTS Radio"></a>
-  <a href="https://aamismangrove.in/"><img src="assets/aami.jpg" width="32%" alt="Aami & The Mangrove title screen"></a>
-  <a href="https://chromewebstore.google.com/detail/wikitree/gmepfbiaaamedihnliggicgbphigbcje"><img src="assets/wikitree.jpg" width="32%" alt="WikiTree: a Wikipedia browsing tree"></a>
+  <a href="https://github.com/Kaapeine/coheremix"><img src="assets/coheremix.jpg" width="24%" alt="Coheremix: mix vs reference comparison"></a>
+  <a href="https://github.com/Kaapeine/nts-tui"><img src="assets/nts-tui.jpg" width="24%" alt="nts-tui: a terminal client for NTS Radio"></a>
+  <a href="https://aamismangrove.in/"><img src="assets/aami.jpg" width="24%" alt="Aami & The Mangrove title screen"></a>
+  <a href="https://chromewebstore.google.com/detail/wikitree/gmepfbiaaamedihnliggicgbphigbcje"><img src="assets/wikitree.jpg" width="24%" alt="WikiTree: a Wikipedia browsing tree"></a>
+  <br>
+  <a href="https://github.com/Kaapeine/URDF-tweaker"><img src="assets/urdf-tweaker.jpg" width="24%" alt="URDF Tweaker: a ROS rqt plugin for editing robot models"></a>
+  <a href="https://github.com/Kaapeine/MotionPlanningAlgorithmsVisualizer"><img src="assets/astar.gif" width="24%" alt="A* path search in the motion planning visualizer"></a>
+  <a href="https://github.com/Kaapeine/Processing-Art"><img src="assets/polar-star.gif" width="24%" alt="Polar star, a Processing sketch"></a>
+  <a href="https://github.com/Kaapeine/Processing-Art"><img src="assets/ellipses.gif" width="24%" alt="Animated ellipses, a Processing sketch"></a>
 </p>
 
 **[Coheremix](https://coheremix.vthsa.in)** ·
