@@ -8,6 +8,12 @@ More about me, my writing, and my music: **[vthsa.in](https://vthsa.in)**
 
 ### Selected projects
 
+<p align="center">
+  <a href="https://github.com/Kaapeine/nts-tui"><img src="assets/nts-tui.jpg" width="32%" alt="nts-tui: a terminal client for NTS Radio"></a>
+  <a href="https://aamismangrove.in/"><img src="assets/aami.jpg" width="32%" alt="Aami & The Mangrove title screen"></a>
+  <a href="https://chromewebstore.google.com/detail/wikitree/gmepfbiaaamedihnliggicgbphigbcje"><img src="assets/wikitree.jpg" width="32%" alt="WikiTree: a Wikipedia browsing tree"></a>
+</p>
+
 **[Coheremix](https://coheremix.vthsa.in)** ·
 Compare your mix against a reference track. Line up the same section in both, then read loudness, spectral, and stereo metrics side by side, with loudness-matched A/B playback.
 
